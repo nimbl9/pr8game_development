@@ -60,7 +60,7 @@ func _physics_process(delta):
 		attack_timer = attack_cooldown
 
 func attack():
-	print("🐾 Кот атакует!")
+	print("Кот атакует!")
 	
 	var space_state = get_world_3d().direct_space_state
 	var query = PhysicsShapeQueryParameters3D.new()
@@ -78,7 +78,7 @@ func attack():
 		var collider = result.collider
 		if collider != self and collider.has_method("take_damage"):
 			collider.take_damage(attack_damage)
-			print("💥 Попадание!")
+			print("Попадание!")
 
 func on_mouse_killed():
 	if hud:
